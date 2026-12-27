@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-26T07:00:18.428Z",
-  "actorCount": 302,
-  "totalTechniques": 595,
+  "generated": "2026-12-27T06:53:38.803Z",
+  "actorCount": 304,
+  "totalTechniques": 596,
   "actors": [
     {
       "name": "0APT",
@@ -3345,6 +3345,17 @@
       ],
       "description": "|  TÁTICA                               \t|  TÉCNICA                                                                                                        \t|  DETALHES                                 ",
       "descriptionPreview": "|  TÁTICA                               \t|  TÉCNICA                                                 ",
+      "aliases": []
+    },
+    {
+      "name": "CyberAv3ngers",
+      "techniqueCount": 1,
+      "cveCount": 0,
+      "techniques": [
+        "T1491"
+      ],
+      "description": "| Technique | Name | Source | Date |",
+      "descriptionPreview": "| Technique | Name | Source | Date |",
       "aliases": []
     },
     {
@@ -11096,6 +11107,49 @@
       "cveCount": 0,
       "techniques": [
         "T1486"
+      ],
+      "description": "| Technique | Name | Source | Date |",
+      "descriptionPreview": "| Technique | Name | Source | Date |",
+      "aliases": []
+    },
+    {
+      "name": "VAPOR PANDA",
+      "techniqueCount": 33,
+      "cveCount": 0,
+      "techniques": [
+        "T1003",
+        "T1036.005",
+        "T1046",
+        "T1057",
+        "T1078",
+        "T1083",
+        "T1098",
+        "T1105",
+        "T1110.003",
+        "T1114",
+        "T1190",
+        "T1210",
+        "T1212",
+        "T1505.003",
+        "T1518.001",
+        "T1550.001",
+        "T1552.001",
+        "T1552.004",
+        "T1552.005",
+        "T1555",
+        "T1558.001",
+        "T1566.002",
+        "T1572",
+        "T1587.001",
+        "T1588.006",
+        "T1588.007",
+        "T1589.001",
+        "T1592",
+        "T1598",
+        "T1608",
+        "T1608.001",
+        "T1609",
+        "T1699"
       ],
       "description": "| Technique | Name | Source | Date |",
       "descriptionPreview": "| Technique | Name | Source | Date |",
